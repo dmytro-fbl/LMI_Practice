@@ -119,12 +119,12 @@
             Become an ACME privilege member and get access to exclusive early season fashion
           </p>
 
-          <div class="border">
+          <form class="border">
 
-            <label>Title</label>
             <div class="form-group">
-              <select class="custom-select" id="title">
-                <option value="? string: ?"></option>
+              <label for="title">Title <span aria-hidden="true">*</span></label>
+              <select class="custom-select" id="title" required aria-required="true">
+                <option value="">Select title...</option>
                 <option value="Mr">Mr</option>
                 <option value="Mrs">Mrs</option>
                 <option value="Miss">Miss</option>
@@ -138,19 +138,19 @@
               </select>
             </div>
 
-            <label>First Name</label>
             <div class="form-group">
-              <input type="text" id="first" class="form-control" autocomplete="off">
+              <label for="first">First Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="first" class="form-control" autocomplete="given-name" required aria-required="true">
             </div>
 
-            <label>Last Name</label>
             <div class="form-group">
-              <input type="text" id="last" class="form-control" autocomplete="off" maxlength="40">
+              <label for="last">Last Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="last" class="form-control" autocomplete="family-name" maxlength="40" required aria-required="true">
             </div>
 
-            <label>Email Address</label>
             <div class="form-group">
-              <input type="text" id="email" class="form-control" autocomplete="off">
+              <label for="email">Email Address <span aria-hidden="true">*</span></label>
+              <input type="email" id="email" class="form-control" autocomplete="email" required aria-required="true">
             </div>
 
             <div class="custom-control custom-checkbox form-group">
@@ -158,9 +158,8 @@
               <label class="custom-control-label signup" for="signup">Signup to our newsletter</label>
             </div>
 
-            <p>Please indicate your shipping option preferences by selecting the relevant option</p>
-
-            <div class=" form-group">
+            <fieldset class="form-group">
+              <legend>Please indicate your shipping option preferences by selecting the relevant option</legend>
               <div class="custom-control custom-radio">
                 <input type="radio" id="customRadio1" name="customRadio" class="custom-control-input">
                 <label class="custom-control-label" for="customRadio1">Standard 10 to 14 days</label>
@@ -169,19 +168,18 @@
                 <input type="radio" id="customRadio2" name="customRadio" class="custom-control-input">
                 <label class="custom-control-label" for="customRadio2">Priority 7 to 10 days</label>
               </div>
-
               <div class="custom-control custom-radio">
                 <input type="radio" id="customRadio3" name="customRadio" class="custom-control-input">
-                <label class="custom-control-label" for="customRadio3">3 workings days</label>
+                <label class="custom-control-label" for="customRadio3">3 working days</label>
               </div>
-            </div>
+            </fieldset>
 
             <p>By creating an account, you acknowledge that you're aware that your personal data will be used in line with our <a href="#">Privacy Policy</a>. View our <a href="#">Customer Data Promise</a> for more information.</p>
 
-            <p>You are also agreeing to cookies being used in line with our <a href="#">Cookie Policy</a> Details on how to disable cookies are set out in the same policy.</p>
+            <p>You are also agreeing to cookies being used in line with our <a href="#">Cookie Policy</a>. Details on how to disable cookies are set out in the same policy.</p>
 
             <button type="submit" class="btn btn-primary">Create Account</button>
-          </div>
+          </form>
         </div>
       </div>
     </div>
